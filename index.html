@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Davi Azevedo | Senior Software Engineer (Backend &amp; Integrations)</title>
+<meta name="description" content="Senior backend engineer building supplier and API integrations, event-driven systems and serverless backends on AWS. Node.js, TypeScript. Based in Londrina, Brazil (UTC-3). Available for contract work.">
+<style>
+:root{--bg:#0f1115;--fg:#e8eaee;--mut:#9aa3b2;--line:#252a33;--acc:#7aa2ff}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#14171c;--mut:#566070;--line:#e3e6ec;--acc:#2354d6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:2rem;margin:0 0 4px;line-height:1.2}
+h2{font-size:1.15rem;margin:44px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:22px 0 4px}
+p{margin:8px 0}
+.sub{color:var(--mut);margin:0 0 18px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.links a{margin-right:16px}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+.tag{color:var(--mut);font-size:.92rem}
+.case p{margin:4px 0}
+.case b{color:var(--mut);font-weight:600}
+footer{margin-top:48px;color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Davi Azevedo</h1>
+<p class="sub">Senior Software Engineer (Backend &amp; Integrations) · Londrina, Brazil (UTC-3)</p>
+<p>I build backends that connect external systems and automate business workflows. I take integrations from API contract to production, including authorization, orchestration and monitoring. My stack is Node.js, TypeScript and AWS serverless, with PostgreSQL and Redis. I work remotely as a B2B contractor through my own company, and I am open to contract and project work.</p>
+<p class="links"><a href="https://www.linkedin.com/in/daviaaze/">LinkedIn</a><a href="https://github.com/daviaaze">GitHub</a><a href="mailto:daviaaze@gmail.com">daviaaze@gmail.com</a></p>
+
+<h2>What I do</h2>
+<ul>
+<li>Supplier and API integrations: booking, ticketing, GDS and channel managers, from contract to production.</li>
+<li>Event-driven and serverless systems on AWS: Lambda, SQS/SNS, EventBridge, Step Functions, DynamoDB.</li>
+<li>Authorization (claims, RBAC), observability (New Relic, Datadog, Sentry) and infrastructure as code (Pulumi, Terraform, Nix).</li>
+<li>Frontend when a feature needs it: React and Next.js.</li>
+<li>Coding agents in a real workflow: shared skills, evals and proof for pull requests.</li>
+</ul>
+
+<h2>How I work, in four cases</h2>
+<p class="tag">Written in general terms. No client names or internal data.</p>
+
+<div class="case">
+<h3>1. Supplier integrations that survive failure</h3>
+<p><b>Problem.</b> External APIs time out, rate-limit and return duplicates.</p>
+<p><b>Decision.</b> Queue-based flows with SQS, EventBridge and Step Functions, idempotency keys, dead-letter queues and reconciliation.</p>
+<p><b>Result.</b> Nine supplier and GDS integrations running in production.</p>
+</div>
+
+<div class="case">
+<h3>2. Claims-based authorization for a multi-agency platform</h3>
+<p><b>Problem.</b> Implicit permissions did not scale across agencies.</p>
+<p><b>Decision.</b> Claims with RBAC tiers and multi-agency oversight.</p>
+<p><b>Result.</b> A permission model other services could reuse.</p>
+</div>
+
+<div class="case">
+<h3>3. Finding the slow query with APM data</h3>
+<p><b>Problem.</b> A critical dashboard API was slow.</p>
+<p><b>Decision.</b> Use New Relic traces to find the bottleneck queries and fix them.</p>
+<p><b>Result.</b> Response time from 1.2 s to 400 ms.</p>
+</div>
+
+<div class="case">
+<h3>4. Trusting coding agents: evals and proof</h3>
+<p><b>Problem.</b> When a skill or model changed, I could not tell if agents got worse.</p>
+<p><b>Decision.</b> A scorecard that marks each step PASS, MISS or N/A, plus proof captured for every pull request.</p>
+<p><b>Result.</b> Regressions are visible, and reviewers check evidence instead of trusting the agent.</p>
+</div>
+
+<h2>Open source and side projects</h2>
+<ul>
+<li><a href="https://github.com/daviaaze/backspace-nix">backspace-nix</a>: declarative deployment of Backspace and LiveKit on NixOS.</li>
+<li><a href="https://github.com/daviaaze/dshell">dshell</a> and <a href="https://github.com/daviaaze/desktop-bar">desktop-bar</a>: a desktop shell and bar in TypeScript for Hyprland.</li>
+<li><a href="https://github.com/daviaaze/VintageAtlas">VintageAtlas</a>: mapping and server monitoring for Vintage Story (C#).</li>
+<li>Nix packaging: <a href="https://github.com/daviaaze/crawl4ai-flake">crawl4ai-flake</a> and <a href="https://github.com/daviaaze/vintagestory-nix">vintagestory-nix</a>.</li>
+</ul>
+
+<h2>Work with me</h2>
+<p>I take backend and integration projects with a defined scope, and ongoing contracts. I overlap with European mornings and US hours. English C1 (IELTS 8.0). Write to <a href="mailto:daviaaze@gmail.com">daviaaze@gmail.com</a> with what you need built and when.</p>
+
+<footer>Davi Azevedo · Londrina, Brazil · <a href="https://www.linkedin.com/in/daviaaze/">LinkedIn</a> · <a href="https://github.com/daviaaze">GitHub</a></footer>
+</main>
+</body>
+</html>
